@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "407375997810",
+    "project_id": "nammavastra-2da08",
+    "storage_bucket": "nammavastra-2da08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407375997810:android:e749b2cdace69bbcbe0beb",
+        "android_client_info": {
+          "package_name": "com.yatheesha.nammavastra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBvLAFPhZwmZIK8UeLDz6sXPH6iWhyhyQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
